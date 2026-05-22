@@ -22,3 +22,6 @@ jobs:
           hostname
           whoami
           uname -a
+
+on:
+  workflow_dispatch:
