@@ -1,27 +1,13 @@
+
 name: Test Runner
 
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
 
 jobs:
-  test-runner:
-    runs-on:
-      - self-hosted
-      - linux
-      - x64
+  test:
+    runs-on: self-hosted
 
     steps:
-      - name: Verification
-        run: echo "Test de fonctionnement du Runner !"
-
-      - name: tests de commandes
-        run: |
-          echo "Runner OK"
-          hostname
-          whoami
-          uname -a
-
-on:
-  workflow_dispatch:
+      - name: Vérifier le runner
+        run: echo "Runner OK"
